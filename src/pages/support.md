@@ -30,6 +30,7 @@ If you see **Starting pages unavailable**, choose **Scan starting pages** and sa
 - Lay each page flat in good light. Keep the corners in view and avoid shadows across your writing.
 - Cover names, student numbers and other private details. Only include work you can share.
 - For reading, start with a sheet for notes and scan it again when you finish.
+- For work in progress, scan the page as it is now. If you’re adding to an essay, scan the same page again with your new paragraphs or edits.
 
 When you submit a check or retry, your pages go to our server and a third-party AI provider. See the [Privacy Policy](/privacy/) for retention and deletion details.
 
