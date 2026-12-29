@@ -39,7 +39,8 @@ If you contact support, we use your email address and the details you send to an
 
 We rely on your permission to share scans for AI verification. We process the information necessary to provide your subscription and requested features, respond to support requests and meet our legal obligations. We do not sell your personal information.
 
-- In **Settings → Privacy Policy**, choose **Withdraw permission** to stop future checks. Withdrawing ends any active session without credit, unlocks your apps and removes the saved scans. Your previous history stays on this iPhone. You will need to agree again and have an active subscription to return to Today and see that history. Once setup is complete you can still open the Privacy Policy to reset local data without agreeing again. Withdrawal does not cancel billing or undo completed checks.
+- To withdraw consent, open **iPhone Settings → Apps → LockedIn**, turn off **Allow AI scan checks**, then reopen LockedIn. Any active session ends without credit. LockedIn deletes that session’s saved scans and unlocks your apps. Withdrawing does not cancel billing or undo checks already completed.
+- Past sessions stay on this iPhone. You need to agree again in LockedIn before you can subscribe or use the app. Viewing past sessions also requires an active subscription. After setup, you can still reset local data from the Privacy Policy without agreeing again.
 - Choose **Settings → Reset Data** when no session is running to remove local history and settings and restart setup.
 - You can change Camera, Screen Time and notification access in your iPhone settings. Camera and Screen Time are required for a study session.
 - To manage billing, open **iPhone Settings → your name → Subscriptions**. See [Apple’s cancellation guide](https://support.apple.com/118428).
