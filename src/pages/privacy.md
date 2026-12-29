@@ -2,28 +2,48 @@
 layout: ../layouts/Layout.astro
 title: "Privacy Policy"
 ---
+
 # Privacy Policy
-**Last Updated:** 14/07/2026
 
-This Privacy Policy explains how LockedIN ("we," "us," or "our") handles your information. We prioritize your privacy and design our application to minimize data handling.
+Updated 29 December 2026
 
-## 1. Information We Do Not Collect
-We do not collect, store, or sell any personally identifiable information (such as your name, email address, phone number, location, or contact list). You can use the application without creating an account or sharing personal details.
+LockedIn helps you focus by pausing apps you choose and comparing your work before and after a study session. You can use LockedIn without creating a separate account. Contact the team responsible for your data at [lockedin@ogoodwinday.co.uk](mailto:lockedin@ogoodwinday.co.uk).
 
-## 2. Image Processing & AI Verification
-The core functionality of the app relies on AI verification to validate work completeness:
-* **Transmission:** Images captured during the scanning section are transmitted securely to our server solely for real-time AI verification.
-* **Immediate Deletion:** Scanned images are processed immediately and are completely deleted from our server right after verification is finished.
-* **No Retained Storage:** We do not archive, store, or save your images, nor do we use them to train public AI models.
+## What happens to your scans
 
-## 3. In-App Purchases (RevenueCat)
-We use RevenueCat to manage subscriptions and in-app purchases. RevenueCat handles anonymous app store transaction receipts and purchase status identifiers to unlock paid features. 
-* RevenueCat does not receive access to your scanned images or personal identity.
-* For more information, please refer to [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy).
+**Taking a scan does not upload it.** When you start a session, LockedIn saves smaller, protected copies of your starting pages on your iPhone. It also keeps your finished scans during the session so you can close the app and come back. These copies are excluded from backups and removed when the session ends.
 
-## 4. Security
-Data transmitted between your device and our servers for AI verification is encrypted in transit using standard HTTPS/TLS protocols.
+**When you tap Verify or Retry**, LockedIn sends your starting pages and the finished scans you submit over an encrypted connection to our server. The server passes them to Google’s Gemini API to compare the work. This includes all the starting pages, even when one finished photo covers several pages. We use the result to decide whether to finish the session or ask you to review your work. A scan check cannot grade your answers.
 
-## 5. Contact Us
-If you have questions about this Privacy Policy, please contact us at:
-* **Email:** lockedin@ogoodwinday.co.uk
+We ask for your permission before you use this feature. Reopening a session does not automatically resubmit your pages. Only scan work you have permission to share. Cover names, student numbers and private or confidential details first.
+
+**How long copies last.** LockedIn processes the pages for the check and does not keep a server archive of your scans. Google’s [abuse monitoring policy](https://aistudio.google.com/docs/usage-policies#how-we-handle-data) describes a 55-day retention period for prompts, context and responses, which can include the pages you send. Authorised reviewers may examine flagged content. Ending a session or deleting a local copy does not remove material that has already been sent.
+
+## What stays on your iPhone
+
+- **Setup.** Your optional first name is used in memory to personalise setup. Other answers are saved on the device while you complete setup. LockedIn clears the questionnaire when you finish and keeps your study settings.
+- **Screen Time.** You choose which apps, categories or websites to pause in Apple’s picker. LockedIn uses the selection tokens on your device to apply restrictions during focus periods. They are not included in scan checks.
+- **Study history.** Your task titles, timings, daily goals, progress and session results stay on this iPhone until you reset the data or delete the app. Your study history is not sent to the AI provider.
+- **Reminders.** If you allow notifications, the app can schedule a reminder just before a previous study time. A task title may appear on your Lock Screen. You can hide previews or disable notifications in iPhone Settings.
+- **Sharing.** You decide whether to share a progress card or a message and whether to include the task name. The app uses the iOS share sheet. The service you choose handles what you share under its own terms.
+
+## Purchases and support
+
+Apple handles payments. We use [RevenueCat](https://www.revenuecat.com/privacy/) to check and restore subscriptions, present plans and understand how the subscription screen is used. This can involve a randomly generated app user ID, purchase history, subscription status, device and app details, country inferred from the connection and interactions with the subscription screen. RevenueCat does not receive your scans. LockedIn does not receive your payment card details.
+
+Apple and RevenueCat retain transaction information as needed to provide access, handle refunds, prevent fraud and meet legal obligations. Resetting local data does not erase store records or cancel a subscription.
+
+If you contact support, we use your email address and the details you send to answer your request and follow up as needed. Please leave private documents and scans out of support messages.
+
+## Your choices
+
+We rely on your permission to share scans for AI verification. We process the information necessary to provide your subscription and requested features, respond to support requests and meet our legal obligations. We do not sell your personal information.
+
+- In **Settings → Privacy Policy**, choose **Withdraw permission** to stop future checks. You will need to agree again to use scan verification. Withdrawal does not cancel billing or undo completed checks.
+- Choose **Settings → Reset Data** when no session is running to remove local history and settings and restart setup.
+- You can change Camera, Screen Time and notification access in your iPhone settings. Camera and Screen Time are required for a study session.
+- To manage billing, open [Apple subscriptions](https://apps.apple.com/account/subscriptions).
+
+Our service providers may process information outside your country. Their privacy notices explain how they handle and protect that information. To ask about safeguards, access, correction, deletion, a copy of your data, or restrictions on its use, contact [lockedin@ogoodwinday.co.uk](mailto:lockedin@ogoodwinday.co.uk). Depending on where you live, you may also have the right to object or complain to a data protection authority, such as the UK [Information Commissioner’s Office](https://ico.org.uk/make-a-complaint/).
+
+[Terms and Conditions](/terms/) and [Support](/support/)
