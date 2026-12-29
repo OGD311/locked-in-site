@@ -1,51 +1,52 @@
 ---
 layout: ../layouts/Layout.astro
-title: "Support"
+title: "LockedIn Support"
 ---
 
-# Support & Help Center
+# LockedIn Support
 
-Welcome to the support page for **LockedIn**. Below you'll find answers to common questions and solutions for troubleshooting.
+## I need to unlock my apps
 
+Your chosen apps are available during rest. To finish a session, tap **Scan to finish** on the timer, scan your work and choose **Verify work**. If you already saved finished pages, choose **Review scans** instead.
 
+To stop early, tap **Emergency exit** on the timer and confirm **End session**. Your apps unlock and the session does not count. You start with three exits and earn one back when you finish a session, up to a maximum of three.
 
-## Emergency Unblocking & Server Issues
-If the verification server is unavailable or you are stuck in a blocked state, use any of the following methods to regain access:
+If you have no exits left, you can still use your apps during rest. If you want to stop sharing scans, choose **Emergency exit → Withdraw scan permission** and confirm. This ends the session without credit, unlocks your apps and removes its saved scans. You will need to agree again to use LockedIn. This does not cancel billing.
 
-* **Automatic Unlock after 4 Attempts:** If the server fails to verify or connect 4 times in a row, the app will automatically disengage the block.
-* **Emergency Exit:** Use the **Emergency Exit** button located directly on the Pomodoro timer screen.
-* **Screen Time PIN Override (iOS):** Go to your device **Settings > Screen Time > App Limits** (or Content & Privacy Restrictions) and enter your Screen Time PIN to manually remove or bypass the blocking restriction.
+## I see “Couldn’t verify”
 
+Check your connection and tap **Retry**. You can retry twice after the first inconclusive check. If the check is still unavailable, LockedIn unlocks your apps and counts your focus time. You can also go back to the timer.
 
+**“Show what changed”** means the check did not find enough visible progress. Choose **Review pages** to compare the same pages, retake a blurry scan or add missing work. An outage will not turn an already rejected set of scans into a completed session.
 
-## Subscriptions & Refunds
-All payments, renewals, and cancellations are processed through your device’s official app store via RevenueCat.
+## Can I close the app?
 
-* **iOS (Apple App Store):** Apple handles all billing and refunds directly. Request a refund by visiting [reportaproblem.apple.com](https://reportaproblem.apple.com).
-* **Android (Google Play Store):** Request a refund directly through the [Google Play Help Center](https://support.google.com/googleplay/answer/2479637).
-* **Subscription Management:** Manage or cancel your active subscription in your device's account settings (Apple ID Settings on iOS or Google Play Subscriptions on Android).
+Yes. LockedIn keeps smaller, protected copies of your scans on this iPhone during the session. Reopen the app to continue. If you see a storage warning, free up space before closing the app so your latest changes can be saved.
 
+If you see **Starting pages unavailable**, choose **Scan starting pages** and save them again to keep the session. If the originals are lost or you cannot use the camera, you can end the session from that screen.
 
+## How do I get a clear scan?
 
-## AI Verification & Scanning Tips
-To ensure your completed work is verified quickly without errors:
+- Lay each page flat in good light. Keep the corners in view and avoid shadows across your writing.
+- Cover names, student numbers and other private details. Only include work you can share.
+- For reading, start with a sheet for notes and scan it again when you finish.
 
-* **Good Lighting:** Ensure the work area is well-lit without heavy shadows.
-* **Clear Framing:** Position the camera directly over the completed task so the image is crisp and legible.
-* **Real-time Deletion:** Remember, images are processed instantly for validation and immediately deleted—none of your photos are saved.
+When you submit a check or retry, your pages go to our server and a third-party AI provider. See the [Privacy Policy](/privacy/) for retention and deletion details.
 
+## How do I change permissions?
 
+LockedIn needs Camera and Screen Time access for study sessions. Check access in iPhone Settings if the camera will not open or the apps you selected are still available during focus. Notifications are optional. To stop study reminders, turn off notifications for LockedIn in iPhone Settings.
 
-## Permissions & System Setup
-If the app is not blocking or unblocking properly, ensure you have granted the required system permissions:
+To stop future scan checks, go to **Settings → Privacy Policy → Withdraw permission** in LockedIn. To clear this iPhone’s local study history and settings, use **Settings → Reset Data** outside a session.
 
-* **Screen Time / Accessibility Permissions:** Ensure **LockedIn** has permission to manage app restrictions in your device settings.
-* **Internet Connection:** An active internet connection is required to transmit images to our server for AI validation.
+## Subscriptions, trials and refunds
 
+An active monthly or yearly subscription is required after setup. Apple shows any free trial you qualify for before you confirm. Cancel at least 24 hours before a trial ends to avoid being charged.
 
+- [Manage or cancel your subscription](https://apps.apple.com/account/subscriptions). Removing the app or resetting your data does not cancel a subscription.
+- Already subscribed? Use **Restore** on the subscription screen with the same Apple Account. Restoring access does not transfer study history from another device.
+- [Request a refund from Apple](https://reportaproblem.apple.com/) or read the [Terms and Conditions](/terms/).
 
-## Still Need Help?
-If you're experiencing an unhandled issue or have feedback, reach out to us directly:
+## Still need help?
 
-* **Email:** lockedin@ogoodwinday.co.uk
-*(Please include your device model and OS version for faster assistance).*
+Email [lockedin@ogoodwinday.co.uk](mailto:lockedin@ogoodwinday.co.uk) with your iPhone model, iOS version and what happened. Please do not attach scans or confidential material.
