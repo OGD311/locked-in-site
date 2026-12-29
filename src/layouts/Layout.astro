@@ -11,9 +11,9 @@ const { frontmatter } = Astro.props;
     <body>
         <nav>
             <a href="/">Home</a>
-            <a href="/privacy">Privacy</a>
-            <a href="/terms">Terms and Conditions</a>
-            <a href="/support">Support</a>
+            <a href="/privacy/">Privacy</a>
+            <a href="/terms/">Terms</a>
+            <a href="/support/">Support</a>
         </nav>
         <main>
             <slot />
@@ -57,13 +57,17 @@ const { frontmatter } = Astro.props;
     nav {
         background-color: var(--color-surface);
         border-bottom: 1px solid var(--color-border);
-        padding: 1rem 2rem;
+        padding: 0.5rem clamp(0.5rem, 3vw, 2rem);
         display: flex;
-        gap: 1.5rem;
+        flex-wrap: wrap;
+        gap: 0 clamp(0.75rem, 4vw, 1.5rem);
         justify-content: center;
     }
 
     nav a {
+        display: inline-flex;
+        min-height: 44px;
+        align-items: center;
         color: var(--color-text);
         text-decoration: none;
         font-weight: 500;
@@ -80,11 +84,25 @@ const { frontmatter } = Astro.props;
         max-width: var(--max-width);
         width: 100%;
         margin: 2rem auto;
-        padding: 2.5rem;
+        padding: clamp(1rem, 5vw, 2.5rem);
+        overflow-wrap: anywhere;
         background-color: var(--color-surface);
         border-radius: 8px;
         box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
         border: 1px solid var(--color-border);
+    }
+
+    @media (max-width: 768px) {
+        body {
+            background-color: var(--color-surface);
+        }
+
+        main {
+            margin: 0 auto;
+            box-shadow: none;
+            border: none;
+            border-radius: 0;
+        }
     }
 
     /* 4. Markdown/Slotted Content Styles */
@@ -101,7 +119,8 @@ const { frontmatter } = Astro.props;
     }
 
     main :global(h1) {
-        font-size: 2.25rem;
+        font-size: clamp(1.75rem, 7vw, 2.25rem);
+        text-wrap: balance;
         margin-top: 0;
         border-bottom: 2px solid var(--color-border);
         padding-bottom: 0.3em;
