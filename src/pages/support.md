@@ -11,7 +11,7 @@ Your chosen apps are available during rest. To finish a session, tap **Scan to f
 
 To stop early, tap **Emergency exit** on the timer and confirm **End session**. Your apps unlock and the session does not count. You start with three exits and earn one back when you finish a session, up to a maximum of three.
 
-If you have no exits left, you can still use your apps during rest. If you want to stop sharing scans, choose **Emergency exit → Withdraw scan permission** and confirm. This ends the session without credit, unlocks your apps and removes its saved scans. You will need to agree again to use LockedIn. This does not cancel billing.
+If you have no exits left, your apps are still available during rest. Finish a session to earn an exit back.
 
 ## I see “Couldn’t verify”
 
@@ -37,7 +37,9 @@ When you submit a check or retry, your pages go to our server and a third-party 
 
 LockedIn needs Camera and Screen Time access for study sessions. Check access in iPhone Settings if the camera will not open or the apps you selected are still available during focus. Notifications are optional. To stop study reminders, turn off notifications for LockedIn in iPhone Settings.
 
-To stop future scan checks, go to **Settings → Privacy Policy → Withdraw permission** in LockedIn. To clear this iPhone’s local study history and settings, use **Settings → Reset Data** outside a session.
+To withdraw scan consent, open **iPhone Settings → Apps → LockedIn**, turn off **Allow AI scan checks**, then reopen LockedIn. This ends any active session without credit, unlocks your apps and removes that session’s scans. It does not cancel your subscription. You’ll need to agree again in LockedIn to use the app.
+
+To clear local study history and settings, use **Settings → Reset Data** outside a session. If you’ve already finished setup, you can also reset from the Privacy Policy on the agreement screen.
 
 ## Subscriptions, trials and refunds
 
