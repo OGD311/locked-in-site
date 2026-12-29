@@ -43,7 +43,7 @@ To stop future scan checks, go to **Settings → Privacy Policy → Withdraw per
 
 An active monthly or yearly subscription is required after setup. Apple shows any free trial you qualify for before you confirm. Cancel at least 24 hours before a trial ends to avoid being charged.
 
-- [Manage or cancel your subscription](https://apps.apple.com/account/subscriptions). Removing the app or resetting your data does not cancel a subscription.
+- In iPhone Settings, tap **your name → Subscriptions → LockedIn** to [manage or cancel your subscription](https://support.apple.com/118428). Removing the app or resetting your data does not cancel a subscription.
 - Already subscribed? Use **Restore** on the subscription screen with the same Apple Account. Restoring access does not transfer study history from another device.
 - [Request a refund from Apple](https://reportaproblem.apple.com/) or read the [Terms and Conditions](/terms/).
 

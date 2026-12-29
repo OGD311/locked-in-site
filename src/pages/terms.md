@@ -16,7 +16,7 @@ These terms apply when you use LockedIn on iPhone. Please read them and our [Pri
 - **Plans.** Choose a monthly or yearly subscription. Apple shows the price, billing period and any trial available to you before you confirm.
 - **Free trial.** If Apple offers you the three-day trial, your chosen plan becomes paid automatically at the end of the trial unless you cancel in time. To avoid being charged, cancel at least 24 hours before the trial ends. Without a trial, Apple charges your Apple Account when you confirm the purchase.
 - **Renewal.** Your plan renews automatically each month or year until you cancel. Apple can charge for renewal in the 24 hours before the next billing period starts.
-- **Cancellation.** Use [Apple subscriptions](https://apps.apple.com/account/subscriptions) to change or cancel your plan and see when access ends. Deleting the app, resetting your data or withdrawing scan permission does not cancel a subscription.
+- **Cancellation.** Open **iPhone Settings → your name → Subscriptions → LockedIn** to change your plan, [cancel with Apple](https://support.apple.com/118428) or see when access ends. Deleting the app, resetting your data or withdrawing scan permission does not cancel a subscription.
 - **Restoring and refunds.** Use Restore on the subscription screen with the Apple Account you used to subscribe. You can [request a refund from Apple](https://reportaproblem.apple.com/).
 
 Apple handles billing under its [Media Services terms](https://www.apple.com/legal/internet-services/itunes/). We use RevenueCat to manage access to your subscription.

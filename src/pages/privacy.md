@@ -42,7 +42,7 @@ We rely on your permission to share scans for AI verification. We process the in
 - In **Settings → Privacy Policy**, choose **Withdraw permission** to stop future checks. You will need to agree again to use scan verification. Withdrawal does not cancel billing or undo completed checks.
 - Choose **Settings → Reset Data** when no session is running to remove local history and settings and restart setup.
 - You can change Camera, Screen Time and notification access in your iPhone settings. Camera and Screen Time are required for a study session.
-- To manage billing, open [Apple subscriptions](https://apps.apple.com/account/subscriptions).
+- To manage billing, open **iPhone Settings → your name → Subscriptions**. See [Apple’s cancellation guide](https://support.apple.com/118428).
 
 Our service providers may process information outside your country. Their privacy notices explain how they handle and protect that information. To ask about safeguards, access, correction, deletion, a copy of your data, or restrictions on its use, contact [lockedin@ogoodwinday.co.uk](mailto:lockedin@ogoodwinday.co.uk). Depending on where you live, you may also have the right to object or complain to a data protection authority, such as the UK [Information Commissioner’s Office](https://ico.org.uk/make-a-complaint/).
 
