@@ -13,7 +13,7 @@ LockedIn helps you focus by pausing apps you choose and comparing your work befo
 
 **Taking a scan does not upload it.** When you start a session, LockedIn saves smaller, protected copies of your starting pages on your iPhone. It also keeps your finished scans during the session so you can close the app and come back. These copies are excluded from backups and removed when the session ends.
 
-**When you tap Verify or Retry**, LockedIn sends your starting pages and the finished scans you submit over an encrypted connection to our server. The server passes them to Google’s Gemini API to compare the work. This includes all the starting pages, even when one finished photo covers several pages. We use the result to decide whether to finish the session or ask you to review your work. A scan check cannot grade your answers.
+**When you submit your work for verification or tap Retry**, LockedIn sends your starting pages and the finished scans you submit over an encrypted connection to our server. The server passes them to Google’s Gemini API to compare the work. This includes all the starting pages, even when one finished photo covers several pages. We use the result to decide whether to finish the session or ask you to review your work. A scan check cannot grade your answers.
 
 We ask for your permission before you use this feature. Reopening a session does not automatically resubmit your pages. Only scan work you have permission to share. Cover names, student numbers and private or confidential details first.
 
@@ -39,7 +39,7 @@ If you contact support, we use your email address and the details you send to an
 
 We rely on your permission to share scans for AI verification. We process the information necessary to provide your subscription and requested features, respond to support requests and meet our legal obligations. We do not sell your personal information.
 
-- In **Settings → Privacy Policy**, choose **Withdraw permission** to stop future checks. You will need to agree again to use scan verification. Withdrawal does not cancel billing or undo completed checks.
+- In **Settings → Privacy Policy**, choose **Withdraw permission** to stop future checks. Withdrawing ends any active session without credit, unlocks your apps and removes the saved scans. Your previous history stays on this iPhone. You will need to agree again and have an active subscription to return to Today and see that history. Once setup is complete you can still open the Privacy Policy to reset local data without agreeing again. Withdrawal does not cancel billing or undo completed checks.
 - Choose **Settings → Reset Data** when no session is running to remove local history and settings and restart setup.
 - You can change Camera, Screen Time and notification access in your iPhone settings. Camera and Screen Time are required for a study session.
 - To manage billing, open **iPhone Settings → your name → Subscriptions**. See [Apple’s cancellation guide](https://support.apple.com/118428).
